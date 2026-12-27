@@ -1528,40 +1528,56 @@ setFrameForObject:
 
 ; HL = object base address (c2X0)
 ; DE = offset from the object's base metasprite tile address (should be a multiple of three)
+; Return: HL = unmodified, A = 0 (unused)
 setMetaspriteForObject:
+; Push the object's base address.
     push HL                                            ;; 00:088a $e5
+; Push the object's metasprite pointer address.
     ld   BC, $06                                       ;; 00:088b $01 $06 $00
     add  HL, BC                                        ;; 00:088e $09
     push HL                                            ;; 00:088f $e5
+; Load the object's metasprite table pointer.
     ld   A, [HL+]                                      ;; 00:0890 $2a
     ld   H, [HL]                                       ;; 00:0891 $66
     ld   L, A                                          ;; 00:0892 $6f
+; Add the offset into the metasprite.
     add  HL, DE                                        ;; 00:0893 $19
+; Load the metasprite entry:
+; C = OAM attributes
+; E = left tile id
+; D = right tile id
     ld   A, [HL+]                                      ;; 00:0894 $2a
     ld   E, [HL]                                       ;; 00:0895 $5e
     inc  HL                                            ;; 00:0896 $23
     ld   D, [HL]                                       ;; 00:0897 $56
     pop  HL                                            ;; 00:0898 $e1
     ld   C, A                                          ;; 00:0899 $4f
+; Load the address of the object's first sprite in shadow OAM.
     inc  HL                                            ;; 00:089a $23
     inc  HL                                            ;; 00:089b $23
     ld   A, [HL+]                                      ;; 00:089c $2a
     ld   H, [HL]                                       ;; 00:089d $66
     ld   L, A                                          ;; 00:089e $6f
+; Write the shadow OAM left tile id.
     inc  HL                                            ;; 00:089f $23
     inc  HL                                            ;; 00:08a0 $23
     ld   [HL], E                                       ;; 00:08a1 $73
     inc  HL                                            ;; 00:08a2 $23
+; Write the shadow OAM left attributes.
     ld   [HL], C                                       ;; 00:08a3 $71
     inc  HL                                            ;; 00:08a4 $23
     inc  HL                                            ;; 00:08a5 $23
     inc  HL                                            ;; 00:08a6 $23
+; Write the shadow OAM right tile id.
     ld   [HL], D                                       ;; 00:08a7 $72
     inc  HL                                            ;; 00:08a8 $23
+; Write the shadow OAM right attributes.
     ld   [HL], C                                       ;; 00:08a9 $71
     pop  HL                                            ;; 00:08aa $e1
     ld   A, $00                                        ;; 00:08ab $3e $00
     ret                                                ;; 00:08ad $c9
+
+; Unused function. Gets the location of an object's sprite from shadow OAM.
     db   $11, $08, $00, $19, $e5, $2a, $66, $6f        ;; 00:08ae ????????
     db   $11, $02, $00, $19, $5e, $23, $23, $23        ;; 00:08b6 ????????
     db   $23, $56, $e1, $23, $23, $c9                  ;; 00:08be ??????
