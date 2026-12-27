@@ -2575,9 +2575,10 @@ scriptOpCodeWaitMapClose:
     xor a
     ld b, a
     ld c, a
+; Process physics for object 0.
+    call processPhysicsForObject                       ;; 00:0dd5 $cd $95 $06
 IF DEF(COLOR)
 ; Set a color palette.
-    call processPhysicsForObject                       ;; 00:0dd5 $cd $95 $06
     ld a, PALETTE_SET_MAP_OBJ
     ld b, PAL_ATTACK
     call loadSinglePaletteBank2
