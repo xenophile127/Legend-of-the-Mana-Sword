@@ -7309,10 +7309,11 @@ loadPalettes:
 ; Set the Hero palette based on current status.
     call loadHeroPaletteForStatus
 ; Set the Follower's palette.
-; Currently this doesn't check if there is a follower.
+; But only if one is present.
+    call checkForFollower
     ld a, [wCurrentFollowerPalette]
     ld b, PAL_FOLLOWER
-    call loadSinglePalette
+    call z, loadSinglePalette
 ; Check whether the Blind/Dark effect is active.
     ld hl, wPlayerSpecialFlags
     bit 1, [hl]
