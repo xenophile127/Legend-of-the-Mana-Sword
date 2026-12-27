@@ -123,28 +123,27 @@ checkPlayfieldBoundaryCollision:
     or   A, A                                          ;; 04:408e $b7
     ret                                                ;; 04:408f $c9
 
+ds 12 ; Free space
+
 bossRunLogic:
-    ld   A, [wCurrentBossDataPointer.high]             ;; 04:4090 $fa $39 $d4
-    ld   D, A                                          ;; 04:4093 $57
-    ld   A, [wCurrentBossDataPointer]                  ;; 04:4094 $fa $38 $d4
-    ld   E, A                                          ;; 04:4097 $5f
-    ld   HL, $00                                       ;; 04:4098 $21 $00 $00
-    add  HL, DE                                        ;; 04:409b $19
+; Load the data pointer which points to the beginning of the boss' entry in bossDataTable.
+    ld hl, wCurrentBossDataPointer
+    ld a, [hl+]
+    ld h, [hl]
+    ld l, a
+; Re-init the boss' speed (number of frames to delay between moving).
+; For some reason this is ticked down in bossUpdate in bank 0.
     ld   A, [HL]                                       ;; 04:409c $7e
     ld   [wBossSpeedTimer], A                          ;; 04:409d $ea $e9 $d3
-    call bossLogic                                     ;; 04:40a0 $cd $a4 $40
-    ret                                                ;; 04:40a3 $c9
-
-bossLogic:
-    push DE                                            ;; 04:40a4 $d5
+    push hl
+    ld hl, wBossCurrentHeadActionPointer
+    ld a, [hl+]
+    ld d, [hl]
+    ld e, a
     ld   A, [wBossCurrentHeadActionStep]               ;; 04:40a5 $fa $ee $d3
     ld   L, A                                          ;; 04:40a8 $6f
     ld   H, $00                                        ;; 04:40a9 $26 $00
     add  HL, HL                                        ;; 04:40ab $29
-    ld   A, [wBossCurrentHeadActionPointer.high]       ;; 04:40ac $fa $3f $d4
-    ld   D, A                                          ;; 04:40af $57
-    ld   A, [wBossCurrentHeadActionPointer]            ;; 04:40b0 $fa $3e $d4
-    ld   E, A                                          ;; 04:40b3 $5f
     add  HL, DE                                        ;; 04:40b4 $19
     ld   A, [HL+]                                      ;; 04:40b5 $2a
     cp   A, $ff                                        ;; 04:40b6 $fe $ff
@@ -183,6 +182,7 @@ bossLogic:
     pop  DE                                            ;; 04:40f1 $d1
     ret                                                ;; 04:40f2 $c9
 
+; de = wCurrentBossDataPointer
 bossMoveBodyObjects:
     ld   HL, $04                                       ;; 04:40f3 $21 $04 $00
     add  HL, DE                                        ;; 04:40f6 $19
@@ -196,7 +196,7 @@ bossMoveBodyObjects:
     ld   D, H                                          ;; 04:4101 $54
     add  HL, DE                                        ;; 04:4102 $19
     add  HL, DE                                        ;; 04:4103 $19
-; A is always zero at this point.
+; A is always zero at this point because all head actions are one step?
     call MultiplyHL_by_A                               ;; 04:4104 $cd $7b $2b
     ld   A, [wBossCurrentMetatileListPointer.high]     ;; 04:4107 $fa $41 $d4
     ld   D, A                                          ;; 04:410a $57
