@@ -71,24 +71,27 @@ assert _NARG <= 8
 assert (\4 & $01) == 0
 assert (\5 & $01) == 0
 
-; The biggest motivation of this macro format is assigning individual CGB color palettes to each sprite,
-; but for the moment there is no game code to handle that so assert that if two color palettes are specified
-; that they are equal.
-IF _NARG > 6
-assert \6 == \7
+DEF ATTR = 0
+IF _NARG == 8
+; Has optional CGB VRAM bank number
+DEF ATTR = \8
 ENDC
 
-; Make sure OAM flags are used correctly.
-IF _NARG == 8
-assert (\2 + \3 + \6 + \8) == (\2 | \3 | \6 | \8)
-assert ((\2 | \3 | \6 | \8) & OAMF_PRI) == 0
-        db \2 | \3 | \6 | \8
-ELSE
-assert (\2 + \3 + \6) == (\2 | \3 | \6)
-assert ((\2 | \3 | \6) & OAMF_PRI) == 0
-        db \2 | \3 | \6
+; Build the OAM attributes
+assert (ATTR + \2 + \3 + \6) == (ATTR | \2 | \3 | \6)
+DEF ATTR = ATTR | \2 | \3 | \6
+assert (ATTR & OAMF_PRI) == 0
+
+DEF TILE_L = \4
+DEF TILE_R = \5
+
+IF _NARG > 6
+IF (\6 != \7)
+assert (\6 + 1 == \7)
+DEF TILE_R += 1
 ENDC
-        db \4, \5
+ENDC
+        db ATTR, TILE_L, TILE_R
 ENDM
 
 MACRO ITEM_DATA

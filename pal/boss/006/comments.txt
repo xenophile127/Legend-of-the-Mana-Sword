@@ -1,0 +1,23 @@
+Palettes for Cyclops.
+
+Background colors are the same as pal/00.
+
+The flash effect (used at the start and end) is unmodified so far.
+
+This uses 8x16 palettes and the leg graphics in one pose are shifted two pixels.
+
+Currently, 8x16 palettes are restricted so the right half can only use the palette one higher than the left. Palettes are laid out to accomodate this restriciton.
+
+Palettes (all contain the line work color):
+2. Gray and green. For the bracer.
+3. Tan and brown. For the legs in standing frames.
+4. Gray and red. Projectile palette, for the morning star.
+5. Green and tan. For the attack pose back leg.
+6. Green and brown. For the attack pose front leg.
+7. Yellow and green. For the face, with yellow for the horn, teeth, and eye.
+
+Above the waist is simple. Below the waist:
+* For the wide stance frames, shift the tiles two pixels and use palette 2 for the hand and 3 for the legs.
+* For the narrow stance, use palette 2 for the hand and 3 for the legs.
+* For the attack frame, use palette 6 for the front leg, and 5 and 6 for the back leg.
+* For the attack frame, an overlay could be positioned in the middle of the legs with palette 2 for the bracer and palette 3 for the leg highlights. This would hit (but not exceed) the sprites-per-line limit.

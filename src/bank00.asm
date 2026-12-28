@@ -1571,16 +1571,20 @@ setMetaspriteForObject:
 ; Write the shadow OAM right tile id.
     ld   [HL], D                                       ;; 00:08a7 $72
     inc  HL                                            ;; 00:08a8 $23
+IF DEF(COLOR)
+; Hack for bosses (and potentially NPCs?) to allow 8x16 color regions.
+; If the second tile id is odd then increment the palette number between the sprites.
+; This relies on the bottom bit of the tile id being ignored in 8x16 sprite mode.
+    ld a, $01
+    and d
+    add c
+    ld c, a
+ENDC
 ; Write the shadow OAM right attributes.
     ld   [HL], C                                       ;; 00:08a9 $71
     pop  HL                                            ;; 00:08aa $e1
     ld   A, $00                                        ;; 00:08ab $3e $00
     ret                                                ;; 00:08ad $c9
-
-; Unused function. Gets the location of an object's sprite from shadow OAM.
-    db   $11, $08, $00, $19, $e5, $2a, $66, $6f        ;; 00:08ae ????????
-    db   $11, $02, $00, $19, $5e, $23, $23, $23        ;; 00:08b6 ????????
-    db   $23, $56, $e1, $23, $23, $c9                  ;; 00:08be ??????
 
 ; Convert a position of a sprite X/Y into a tile position X/Y
 pixelToTilePosition:

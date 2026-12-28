@@ -3988,8 +3988,13 @@ data_04_6e86:
 bodyCyclopsStarFarBack:
     db   $06, $10, $f0                                 ;; 04:6ea5
     db   $09, $10, $00
+IF DEF(COLOR)
+    db   $05, $fe, $10
+    db   $08, $0e, $10
+ELSE
     db   $05, $00, $10
     db   $08, $10, $10
+ENDC
     db   $0e, $30, $f0
     db   $0f, $20, $f0
     db   $ff
@@ -4006,8 +4011,13 @@ bodyCyclopsStarBack:
 bodyCyclopsStarForward:
     db   $02, $10, $f0                                 ;; 04:6ecb
     db   $03, $10, $00
+IF DEF(COLOR)
+    db   $05, $fe, $10
+    db   $08, $0e, $10
+ELSE
     db   $05, $00, $10
     db   $08, $10, $10
+ENDC
     db   $0d, $00, $f0
     db   $0d, $00, $f0
     db   $ff

@@ -77,7 +77,11 @@ bossGfxKary:
 
 ;@gfximg name=boss/cyclops width=2 height=27
 bossGfxCyclops:
+IF DEF(COLOR)
+    INCBIN "boss/cyclops_color.bin"
+ELSE
     INCBIN "boss/cyclops.bin"                          ;; 0b:5ac0
+ENDC
     db   $99, $99, $66, $66, $00, $00, $00, $00        ;; 0b:5e20 ????????
     db   $00, $00, $00, $00, $00, $00, $00, $00        ;; 0b:5e28 ????????
 
