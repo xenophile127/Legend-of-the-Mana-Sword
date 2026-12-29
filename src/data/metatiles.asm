@@ -85,7 +85,7 @@ metatilesOutdoor:
     METATILE $10, $77, $7c, $7d, $c0, $07, BGP_RIVER, BGP_SHORE, BGP_SHORE, BGP_SHORE ;; $28
     METATILE $84, $85, $86, $87, $f0, $07, BGP_DOCK        ;; $29
     METATILE $2e, $3e, $36, $37, $28, $04                  ;; $2a
-    METATILE $7f, $7f, $7f, $7f, $30, $05                  ;; $2b
+    METATILE $7f, $7f, $7f, $7f, $30, $05, BGP_STEPS       ;; $2b
     METATILE $ea, $ea, $ea, $eb, $30, $05                  ;; $2c
     METATILE $62, $63, $c4, $65, $30, $84                  ;; $2d
     METATILE $c2, $c3, $c4, $c5, $30, $84, BGP_DOOR        ;; $2e
@@ -101,7 +101,7 @@ metatilesOutdoor:
     METATILE $88, $89, $8b, $8c, $00, $05, BGP_SKY         ;; $38
     METATILE $89, $8a, $8c, $8d, $00, $05, BGP_SKY         ;; $39
     METATILE $8a, $b5, $8d, $8e, $00, $05, BGP_SKY         ;; $3a
-    METATILE $1f, $7f, $1f, $7f, $30, $05                  ;; $3b
+    METATILE $1f, $7f, $1f, $7f, $30, $05, BGP_STEPS       ;; $3b
     METATILE $eb, $25, $25, $25, $30, $05                  ;; $3c
     METATILE $20, $de, $20, $dd, $30, $05                  ;; $3d
 ; Fancy parapet with sky.
@@ -150,7 +150,7 @@ metatilesOutdoor:
     METATILE $d1, $d1, $30, $31, $00, $04                  ;; $68
     METATILE $c6, $2f, $c7, $2f, $38, $05                  ;; $69
     METATILE $26, $26, $26, $26, $30, $85                  ;; $6a
-    METATILE $7f, $7f, $7f, $7f, $30, $85                  ;; $6b
+    METATILE $7f, $7f, $7f, $7f, $30, $85, BGP_STEPS       ;; $6b
     METATILE $30, $31, $d1, $d1, $00, $04                  ;; $6c
     METATILE $10, $10, $b4, $31, $80, $04, BGP_RIVER, BGP_RIVER, BGP_DEFAULT, BGP_DEFAULT ;; $6d
     METATILE $c6, $2f, $c6, $2f, $30, $05                  ;; $6e
@@ -166,7 +166,7 @@ metatilesOutdoor:
     METATILE $08, $09, $08, $09, $f0, $07, BGP_FALLS       ;; $78
     METATILE $d1, $d1, $cf, $d0, $00, $04                  ;; $79
     METATILE $2d, $2d, $2d, $2d, $30, $85                  ;; $7a
-    METATILE $1f, $7f, $1f, $7f, $30, $85                  ;; $7b
+    METATILE $1f, $7f, $1f, $7f, $30, $85, BGP_STEPS       ;; $7b
     METATILE $2e, $2f, $2e, $2f, $00, $05                  ;; $7c
     METATILE $88, $89, $8a, $8b, $f0, $87, BGP_SKY         ;; $7d
     METATILE $25, $25, $25, $25, $00, $05                  ;; $7e
@@ -176,7 +176,7 @@ metatilesTown:
     METATILE $70, $71, $70, $71, $30, $05                  ;; $00
     METATILE $70, $71, $fe, $ff, $00, $05                  ;; $01
     METATILE $3c, $25, $47, $3d, $20, $04                  ;; $02
-    METATILE $f2, $f2, $f2, $f2, $30, $05                  ;; $03
+    METATILE $f2, $f2, $f2, $f2, $30, $05, BGP_STEPS       ;; $03
     METATILE $56, $25, $57, $58, $20, $05                  ;; $04
     METATILE $25, $59, $5a, $5b, $20, $05                  ;; $05
     METATILE $27, $10, $10, $10, $00, $07, BGP_RIVER       ;; $06
@@ -192,7 +192,7 @@ metatilesTown:
     METATILE $3f, $25, $44, $40, $20, $05                  ;; $10
     METATILE $42, $43, $44, $45, $00, $04                  ;; $11
     METATILE $46, $47, $48, $49, $00, $04                  ;; $12
-    METATILE $f3, $f2, $f3, $f2, $30, $05                  ;; $13
+    METATILE $f3, $f2, $f3, $f2, $30, $05, BGP_STEPS       ;; $13
     METATILE $5c, $5d, $5e, $26, $00, $04                  ;; $14
     METATILE $5f, $60, $26, $61, $00, $04                  ;; $15
     METATILE $10, $10, $29, $10, $00, $07, BGP_RIVER       ;; $16
@@ -250,7 +250,7 @@ metatilesTown:
     METATILE $6f, $e6, $e6, $e7, $00, $05                  ;; $4a
     METATILE $e3, $e4, $70, $71, $10, $05                  ;; $4b
     METATILE $26, $26, $26, $26, $30, $85                  ;; $4c
-    METATILE $f8, $f9, $fa, $fb, $30, $85                  ;; $4d
+    METATILE $f8, $f9, $fa, $fb, $30, $85, BGP_STAIR_UP    ;; $4d
     METATILE $bf, $c0, $c1, $c2, $30, $85                  ;; $4e
     METATILE $b9, $ba, $9c, $9b, $20, $05                  ;; $4f
     METATILE $94, $94, $94, $94, $00, $05                  ;; $50
@@ -299,7 +299,7 @@ metatilesTown:
     METATILE $d1, $d1, $d2, $d2, $30, $05                  ;; $7b
     METATILE $d4, $d5, $d4, $d5, $30, $05                  ;; $7c
     METATILE $1e, $1f, $1f, $1e, $30, $85                  ;; $7d
-    METATILE $f3, $f2, $f3, $f2, $30, $85                  ;; $7e
+    METATILE $f3, $f2, $f3, $f2, $30, $85, BGP_STEPS       ;; $7e
     METATILE $3a, $3b, $4c, $7e, $30, $8d                  ;; $7f
 ; Expansion:
 ; Cliff edge with grass, used in Ifrit's antechamber.
@@ -328,7 +328,7 @@ metatilesTown:
 metatilesIndoor:
     METATILE $1b, $1c, $1d, $1e, $30, $05                  ;; $00
     METATILE $e4, $e5, $b0, $b1, $00, $05                  ;; $01
-    METATILE $13, $14, $15, $16, $30, $85                  ;; $02
+    METATILE $13, $14, $15, $16, $30, $85, BGP_STAIR_DOWN  ;; $02
     METATILE $1b, $2f, $1d, $3f, $08, $00                  ;; $03
     METATILE $21, $45, $47, $22, $00, $00                  ;; $04
     METATILE $21, $24, $33, $34, $00, $00                  ;; $05
@@ -343,7 +343,7 @@ metatilesIndoor:
     METATILE $1b, $1c, $8c, $8d, $20, $04                  ;; $0e
     METATILE $92, $93, $94, $95, $00, $05                  ;; $0f
     METATILE $48, $25, $30, $49, $00, $00                  ;; $10
-    METATILE $17, $18, $19, $1a, $30, $85                  ;; $11
+    METATILE $17, $18, $19, $1a, $30, $85, BGP_STAIR_UP    ;; $11
     METATILE $50, $51, $60, $61, $00, $00                  ;; $12
     METATILE $52, $53, $62, $63, $00, $00                  ;; $13
     METATILE $2e, $1c, $3e, $1e, $08, $00                  ;; $14
@@ -383,7 +383,7 @@ metatilesIndoor:
     METATILE $d4, $d4, $d4, $d4, $30, $05                  ;; $36
     METATILE $d5, $d6, $d7, $d8, $00, $04                  ;; $37
     METATILE $db, $dc, $dd, $de, $30, $05                  ;; $38
-    METATILE $d9, $d9, $d9, $d9, $30, $05                  ;; $39
+    METATILE $d9, $d9, $d9, $d9, $30, $05, BGP_STEPS       ;; $39 Unused?
     METATILE $da, $da, $da, $da, $30, $05                  ;; $3a
     METATILE $e0, $e1, $e2, $e3, $04, $04, BGP_TREE        ;; $3b
     METATILE $e4, $e5, $e6, $e7, $30, $05                  ;; $3c
@@ -442,7 +442,7 @@ metatilesIndoor:
 metatilesCaves:
     METATILE $1b, $1c, $1d, $1e, $30, $05                  ;; $00
     METATILE $44, $21, $22, $46, $00, $00                  ;; $01
-    METATILE $13, $14, $15, $16, $30, $85                  ;; $02
+    METATILE $13, $14, $15, $16, $30, $85, BGP_STAIR_DOWN  ;; $02
     METATILE $1b, $2f, $1d, $3f, $08, $00                  ;; $03
     METATILE $21, $45, $47, $22, $00, $00                  ;; $04
     METATILE $21, $24, $33, $34, $00, $00                  ;; $05
@@ -457,7 +457,7 @@ metatilesCaves:
     METATILE $1b, $1c, $8c, $8d, $20, $04                  ;; $0e
     METATILE $92, $93, $94, $95, $00, $05                  ;; $0f
     METATILE $48, $25, $30, $49, $00, $00                  ;; $10
-    METATILE $17, $18, $19, $1a, $30, $85                  ;; $11
+    METATILE $17, $18, $19, $1a, $30, $85, BGP_STAIR_UP    ;; $11
     METATILE $50, $51, $60, $61, $00, $00                  ;; $12
     METATILE $52, $53, $62, $63, $00, $00                  ;; $13
     METATILE $2e, $1c, $3e, $1e, $08, $00                  ;; $14
@@ -534,7 +534,7 @@ metatilesCaves:
     METATILE $f2, $f3, $f4, $f5, $00, $05                  ;; $5a
     METATILE $f6, $f7, $f8, $f9, $30, $05                  ;; $5b
     METATILE $fa, $fb, $fc, $fd, $05, $05                  ;; $5c
-    METATILE $fe, $fe, $fe, $fe, $30, $05                  ;; $5d
+    METATILE $fe, $fe, $fe, $fe, $30, $05, BGP_STEPS       ;; $5d
     METATILE $cc, $cd, $ce, $cf, $31, $05                  ;; $5e
     METATILE $ee, $ef, $f0, $f1, $00, $05                  ;; $5f
     METATILE $c6, $c6, $c7, $c7, $30, $55                  ;; $60
@@ -549,21 +549,21 @@ metatilesCaves:
     METATILE $da, $db, $dc, $dd, $30, $45                  ;; $69
     METATILE $bc, $bd, $be, $bf, $03, $05                  ;; $6a
     METATILE $9a, $9b, $9c, $9d, $03, $04                  ;; $6b
-    METATILE $2e, $fe, $3e, $fe, $08, $00                  ;; $6c
-    METATILE $fe, $2f, $fe, $3f, $08, $00                  ;; $6d
-    METATILE $2c, $fe, $3c, $fe, $08, $00                  ;; $6e
-    METATILE $fe, $2d, $fe, $3d, $08, $00                  ;; $6f
+    METATILE $2e, $fe, $3e, $fe, $08, $00                  ;; $6c Unused?
+    METATILE $fe, $2f, $fe, $3f, $08, $00                  ;; $6d Unused?
+    METATILE $2c, $fe, $3c, $fe, $08, $00                  ;; $6e Unused?
+    METATILE $fe, $2d, $fe, $3d, $08, $00                  ;; $6f Unused?
     METATILE $e6, $e7, $e8, $e9, $30, $75                  ;; $70
-    METATILE $32, $fe, $42, $fe, $08, $00                  ;; $71
-    METATILE $fe, $32, $fe, $43, $08, $00                  ;; $72
+    METATILE $32, $fe, $42, $fe, $08, $00                  ;; $71 Unused?
+    METATILE $fe, $32, $fe, $43, $08, $00                  ;; $72 Unused?
     METATILE $1f, $a1, $ac, $ad, $07, $04                  ;; $73
-    METATILE $a2, $a4, $a2, $a4, $00, $04                  ;; $74
-    METATILE $ea, $eb, $ec, $ed, $30, $05                  ;; $75
-    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $76
-    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $77
-    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $78
-    METATILE $12, $12, $12, $12, $00, $00                  ;; $79
-    METATILE $12, $12, $12, $12, $00, $00                  ;; $7a
+    METATILE $a2, $a4, $a2, $a4, $00, $04                  ;; $74 Unused?
+    METATILE $ea, $eb, $ec, $ed, $30, $05                  ;; $75 Unused?
+    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $76 Unused?
+    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $77 Unused?
+    METATILE $ff, $ff, $ff, $ff, $00, $00                  ;; $78 Unused?
+    METATILE $12, $12, $12, $12, $00, $00                  ;; $79 Unused?
+    METATILE $12, $12, $12, $12, $00, $00                  ;; $7a Unused?
 
 metatilesTitle:
     METATILE $11, $11, $11, $11, $30, $00                  ;; $00
@@ -685,7 +685,7 @@ metatilesWorldmap:
     METATILE $10, $77, $7c, $7d, $c0, $07, BGP_RIVER, BGP_SHORE, BGP_SHORE, BGP_SHORE ;; $28
     METATILE $84, $85, $86, $87, $f0, $07, BGP_DOCK        ;; $29
     METATILE $88, $89, $8a, $8b, $f0, $07, BGP_DOCK        ;; $2a
-    METATILE $7f, $7f, $7f, $7f, $30, $05                  ;; $2b
+    METATILE $7f, $7f, $7f, $7f, $30, $05, BGP_STEPS       ;; $2b
     METATILE $3f, $2f, $44, $40, $20, $06                  ;; $2c
     METATILE $4a, $4b, $2d, $4d, $10, $04, BGP_DEFAULT, BGP_DEFAULT, BGP_SAND, BGP_DEFAULT ;; $2d
     METATILE $c2, $c3, $c4, $c5, $30, $84, BGP_DOOR        ;; $2e
@@ -750,7 +750,7 @@ metatilesWorldmap:
     METATILE $fa, $b3, $fb, $b2, $30, $05                  ;; $68
     METATILE $c6, $2f, $c7, $2f, $30, $05                  ;; $69
     METATILE $26, $26, $26, $26, $30, $85                  ;; $6a
-    METATILE $7f, $7f, $7f, $7f, $30, $85                  ;; $6b
+    METATILE $7f, $7f, $7f, $7f, $30, $85, BGP_STEPS       ;; $6b
     METATILE $30, $31, $d1, $d1, $00, $04                  ;; $6c
     METATILE $10, $10, $b4, $31, $80, $04, BGP_RIVER, BGP_RIVER, BGP_DEFAULT, BGP_DEFAULT ;; $6d
     METATILE $c6, $2f, $c6, $2f, $30, $05                  ;; $6e
@@ -783,7 +783,7 @@ metatilesManaland:
     METATILE $70, $71, $70, $71, $30, $05                  ;; $00
     METATILE $70, $71, $fe, $ff, $00, $05                  ;; $01
     METATILE $3c, $25, $47, $3d, $20, $04                  ;; $02
-    METATILE $f2, $f2, $f2, $f2, $30, $05                  ;; $03
+    METATILE $f2, $f2, $f2, $f2, $30, $05, BGP_STEPS       ;; $03
     METATILE $56, $71, $57, $58, $20, $05                  ;; $04
     METATILE $70, $59, $5a, $5b, $20, $05                  ;; $05
     METATILE $27, $10, $10, $10, $00, $07, BGP_RIVER       ;; $06
@@ -800,7 +800,7 @@ metatilesManaland:
     METATILE $3f, $25, $44, $40, $20, $05                  ;; $10
     METATILE $42, $43, $44, $45, $00, $04                  ;; $11
     METATILE $46, $47, $48, $49, $00, $04                  ;; $12
-    METATILE $f3, $f2, $f3, $f2, $30, $05                  ;; $13
+    METATILE $f3, $f2, $f3, $f2, $30, $05, BGP_STEPS       ;; $13
 ; Castle tower left
     METATILE $db, $d4, $db, $d4, $00, $04                  ;; $14
 ; Castle tower right
@@ -912,7 +912,7 @@ metatilesManaland:
     METATILE $d1, $d1, $d2, $d2, $30, $05                  ;; $7b
     METATILE $d4, $d5, $d4, $d5, $30, $05                  ;; $7c
     METATILE $1e, $1f, $1f, $1e, $30, $85                  ;; $7d
-    METATILE $f3, $f2, $f3, $f2, $30, $85                  ;; $7e
+    METATILE $f3, $f2, $f3, $f2, $30, $85, BGP_STEPS       ;; $7e
     METATILE $3a, $3b, $4c, $7e, $30, $8d                  ;; $7f
 ; Expansion:
 ; Parapet with cloud, used in Castle Granz.
