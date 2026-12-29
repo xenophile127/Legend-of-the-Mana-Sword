@@ -9,6 +9,6 @@ Background palettes based off of the default BIOS auto-colorization of Final Fan
  - pal4.pal: Brown (white, tan, brown, black). Sort of an easter-egg at the moment. This is used for the trunks of the trees in the Manaland. The colors are based off of a pretty widely used palette in the GBC BIOS. It has also been considered for the palisades, dead trees, sand, rubble, and floatrocks on the worldmap but it seems too attention grabbing.
  - pal5.pal: Blue (white, light blue, blue, black). Light blue taken from GBC BIOS palettes where it is normally paired with a pure blue (0000ff). Currently used for waterfalls and snowdrifts.
  - pal6.pal: Gray (white, light gray, dark gray, black). Common GBC BIOS monochrome palette. Currently used for steps.
- - pal7.pal: Unused.
+ - pal7.pal: Blue/brown (white, tan, blue, black). Needed for the prow of the airship.
 
 Sprite palettes are unused at this point. While they are loaded, all sprites should be dynamically loading their own palettes as they are needed.
