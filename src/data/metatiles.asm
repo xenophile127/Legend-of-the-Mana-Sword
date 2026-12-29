@@ -203,19 +203,19 @@ metatilesTown:
     METATILE $96, $97, $98, $99, $30, $0d                  ;; $1b
     METATILE $34, $35, $c8, $c9, $04, $04, BGP_TREE        ;; $1c
     METATILE $7c, $7d, $7f, $80, $00, $05, BGP_SIGN_INN    ;; $1d
-    METATILE $c3, $c4, $c5, $c6, $00, $04, BGP_BARREL      ;; $1e
+    METATILE $c3, $c4, $c5, $c6, $00, $04, BGP_AIRSHIP     ;; $1e
     METATILE $00, $01, $02, $03, $30, $05                  ;; $1f
     METATILE $4a, $4b, $25, $4d, $10, $04                  ;; $20
     METATILE $4e, $4f, $50, $51, $00, $04                  ;; $21
     METATILE $52, $53, $54, $25, $10, $04                  ;; $22
     METATILE $4e, $41, $55, $25, $10, $04                  ;; $23
-    METATILE $f4, $f5, $f6, $f7, $30, $05, BGP_DOCK        ;; $24
+    METATILE $f4, $f5, $f6, $f7, $30, $05, BGP_AIRSHIP     ;; $24
     METATILE $cc, $cd, $ce, $cf, $30, $05                  ;; $25
     METATILE $d1, $d1, $d2, $d2, $00, $04                  ;; $26
     METATILE $d4, $d5, $d4, $d5, $00, $04                  ;; $27
-    METATILE $ac, $ad, $b3, $b4, $00, $04                  ;; $28
-    METATILE $ae, $ae, $ae, $ae, $30, $05                  ;; $29
-    METATILE $b5, $b5, $b7, $b7, $00, $04                  ;; $2a
+    METATILE $ac, $ad, $b3, $b4, $00, $04, BGP_AIRSHIP     ;; $28
+    METATILE $ae, $ae, $ae, $ae, $30, $05, BGP_AIRSHIP     ;; $29
+    METATILE $b5, $b5, $b7, $b7, $00, $04, BGP_AIRSHIP     ;; $2a
     METATILE $a8, $a9, $aa, $ab, $30, $0d, BGP_AIRSHIP     ;; $2b
     METATILE $a7, $d3, $93, $a7, $00, $04, BGP_AIRSHIPSKY, BGP_AIRSHIP, BGP_SKY, BGP_AIRSHIPSKY ;; $2c
     METATILE $b9, $ba, $bb, $bc, $30, $05                  ;; $2d
@@ -296,7 +296,7 @@ metatilesTown:
     METATILE $22, $23, $9c, $9b, $20, $05, BGP_COBBLE, BGP_COBBLE, BGP_DEFAULT, BGP_DEFAULT ;; $78
     METATILE $10, $10, $10, $10, $00, $07, BGP_RIVER       ;; $79
     METATILE $9d, $9e, $9c, $9b, $20, $05                  ;; $7a
-    METATILE $d1, $d1, $d2, $d2, $30, $05                  ;; $7b
+    METATILE $d1, $d1, $d2, $d2, $30, $05, BGP_AIRSHIP     ;; $7b
     METATILE $d4, $d5, $d4, $d5, $30, $05                  ;; $7c
     METATILE $1e, $1f, $1f, $1e, $30, $85                  ;; $7d
     METATILE $f3, $f2, $f3, $f2, $30, $85, BGP_STEPS       ;; $7e
@@ -324,6 +324,12 @@ metatilesTown:
     METATILE $3f, $d0, $44, $40, $20, $05, BGP_DEFAULT, BGP_SKY, BGP_DEFAULT, BGP_DEFAULT ;; $8c ($10)
 ; Variant of the ship siding with a new rivet tile to interface with the edited prow for color.
     METATILE $b8, $b8, $d3, $b8, $00, $04, BGP_AIRSHIP     ;; $8d ($5c)
+; Variant barrel for villages (anywhere except the airship deck).
+    METATILE $c3, $c4, $c5, $c6, $00, $04, BGP_CASK        ;; $8e ($1e)
+; Variant door for the airship.
+    METATILE $15, $16, $17, $18, $30, $85, BGP_AIRSHIP     ;; $8f ($37)
+; Variant bridge for Topple (not the airship).
+    METATILE $f4, $f5, $f6, $f7, $30, $05, BGP_DOCK        ;; $90 ($24)
 
 metatilesIndoor:
     METATILE $1b, $1c, $1d, $1e, $30, $05                  ;; $00
@@ -814,7 +820,7 @@ metatilesManaland:
     METATILE $96, $97, $98, $99, $30, $0d                  ;; $1b
     METATILE $34, $35, $c8, $c9, $04, $04, BGP_TREE        ;; $1c
     METATILE $7c, $7d, $7f, $80, $00, $05, BGP_SIGN_INN    ;; $1d
-    METATILE $c3, $c4, $c5, $c6, $00, $04, BGP_BARREL      ;; $1e
+    METATILE $c3, $c4, $c5, $c6, $00, $04, BGP_CASK        ;; $1e
 ; Castle tower bottom right
     METATILE $d7, $d8, $d9, $da, $10, $04                  ;; $1f
     METATILE $4a, $4b, $70, $4d, $10, $04                  ;; $20

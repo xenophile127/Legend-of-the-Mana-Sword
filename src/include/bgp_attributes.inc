@@ -4,10 +4,10 @@ DEF BGP_SPECIAL     RB 1
 
 ; Default palette. While there are a limited number palettes available it makes sense to have a catch-all.
 DEF BGP_AIRSHIP     RB 0
-DEF BGP_BARREL      RB 0
 DEF BGP_BRIDGE      RB 0
 DEF BGP_CABIN_ROOF  RB 0
 DEF BGP_CABIN_WALL  RB 0
+DEF BGP_CASK        RB 0
 DEF BGP_COBBLE      RB 0
 DEF BGP_DIRT        RB 0
 DEF BGP_DOOR        RB 0
