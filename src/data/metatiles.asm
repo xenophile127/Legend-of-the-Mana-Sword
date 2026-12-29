@@ -172,6 +172,11 @@ metatilesOutdoor:
     METATILE $25, $25, $25, $25, $00, $05                  ;; $7e
     METATILE $96, $97, $98, $99, $05, $04, BGP_TREE        ;; $7f
 
+; Chessboard where you face Julius 1. Dark squares are modified to be darker.
+    METATILE $25, $25, $25, $25, $30, $05, BGP_CHESS       ;; $80 ($25) ; White
+    METATILE $b5, $b5, $b5, $b5, $b5, $05, BGP_CHESS       ;; $81 ($65) ; Dark
+    METATILE $cf, $d0, $d2, $d2, $00, $04, BGP_CHESS       ;; $82 ($5a) ; Base
+
 metatilesTown:
     METATILE $70, $71, $70, $71, $30, $05                  ;; $00
     METATILE $70, $71, $fe, $ff, $00, $05                  ;; $01

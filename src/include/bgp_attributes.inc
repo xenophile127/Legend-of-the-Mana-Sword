@@ -63,6 +63,7 @@ DEF BGP_SNOW        RB 0
 DEF BGP_BLUE        RB 1
 
 ; Grayscale palette
+DEF BGP_CHESS       RB 0
 DEF BGP_MAST        RB 0
 DEF BGP_STEPS       RB 0
 DEF BGP_GRAY        RB 1
