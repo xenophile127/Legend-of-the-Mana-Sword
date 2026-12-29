@@ -260,7 +260,7 @@ metatilesTown:
     METATILE $b9, $ba, $9c, $9b, $20, $05                  ;; $4f
     METATILE $94, $94, $94, $94, $00, $05                  ;; $50
     METATILE $94, $94, $95, $95, $00, $05                  ;; $51
-    METATILE $a1, $a2, $a3, $a4, $00, $05                  ;; $52
+    METATILE $a1, $a2, $a3, $a4, $00, $05, BGP_MENOS_WALL  ;; $52
     METATILE $8c, $8d, $8f, $90, $00, $75, BGP_SKY         ;; $53
     METATILE $8d, $8e, $90, $91, $00, $75, BGP_SKY         ;; $54
     METATILE $73, $86, $88, $89, $00, $05                  ;; $55
@@ -294,7 +294,7 @@ metatilesTown:
     METATILE $2c, $2c, $2d, $2d, $00, $04                  ;; $71
     METATILE $2c, $31, $2d, $33, $00, $04                  ;; $72
     METATILE $67, $67, $68, $68, $00, $04, BGP_MENOS_ROOF  ;; $73
-    METATILE $68, $68, $69, $69, $00, $04, BGP_MENOS_WALL  ;; $74
+    METATILE $68, $68, $69, $69, $00, $04, BGP_MENOS_ROOF  ;; $74
     METATILE $70, $71, $9c, $9b, $20, $05                  ;; $75
     METATILE $20, $23, $20, $2b, $30, $05, BGP_COBBLE      ;; $76
     METATILE $20, $23, $21, $2b, $30, $05, BGP_COBBLE      ;; $77
