@@ -54,9 +54,9 @@ metatilesOutdoor:
     METATILE $d7, $dc, $d7, $dc, $00, $04                  ;; $0a
     METATILE $3a, $3b, $4c, $7e, $30, $0d                  ;; $0b
     METATILE $26, $26, $26, $26, $00, $05                  ;; $0c
-    METATILE $f0, $f1, $f0, $f1, $00, $04                  ;; $0d
-    METATILE $f2, $f3, $f2, $f3, $00, $04                  ;; $0e
-    METATILE $e5, $e5, $e5, $e5, $00, $04                  ;; $0f
+    METATILE $f0, $f1, $f0, $f1, $00, $04, BGP_TEMPLE      ;; $0d
+    METATILE $f2, $f3, $f2, $f3, $00, $04, BGP_TEMPLE      ;; $0e
+    METATILE $e5, $e5, $e5, $e5, $00, $04, BGP_PORTCULLIS  ;; $0f
     METATILE $56, $b3, $57, $58, $20, $06                  ;; $10
     METATILE $0c, $0d, $0e, $0f, $c0, $07, BGP_OCEAN       ;; $11
     METATILE $b2, $59, $5a, $5b, $20, $02                  ;; $12
@@ -71,9 +71,9 @@ metatilesOutdoor:
 ; Curved tower base tiles with stone pattern floor.
     METATILE $d3, $d4, $df, $d6, $10, $04                  ;; $1b
     METATILE $d7, $d8, $d9, $e0, $10, $04                  ;; $1c
-    METATILE $f4, $f5, $f6, $f7, $10, $04                  ;; $1d
-    METATILE $f8, $f9, $fa, $fb, $10, $04                  ;; $1e
-    METATILE $e5, $e5, $e6, $e6, $00, $04                  ;; $1f
+    METATILE $f4, $f5, $f6, $f7, $10, $04, BGP_TEMPLE      ;; $1d
+    METATILE $f8, $f9, $fa, $fb, $10, $04, BGP_TEMPLE      ;; $1e
+    METATILE $e5, $e5, $e6, $e6, $00, $04, BGP_PORTCULLIS  ;; $1f
     METATILE $4a, $4b, $b3, $4d, $10, $04                  ;; $20
     METATILE $52, $53, $54, $b2, $10, $04                  ;; $21
     METATILE $3f, $b3, $44, $40, $20, $06                  ;; $22
@@ -86,10 +86,10 @@ metatilesOutdoor:
     METATILE $84, $85, $86, $87, $f0, $07, BGP_DOCK        ;; $29
     METATILE $2e, $3e, $36, $37, $28, $04                  ;; $2a
     METATILE $7f, $7f, $7f, $7f, $30, $05, BGP_STEPS       ;; $2b
-    METATILE $ea, $ea, $ea, $eb, $30, $05                  ;; $2c
+    METATILE $ea, $ea, $ea, $eb, $30, $05, BGP_TEMPLE      ;; $2c
     METATILE $62, $63, $c4, $65, $30, $84                  ;; $2d
     METATILE $c2, $c3, $c4, $c5, $30, $84, BGP_DOOR        ;; $2e
-    METATILE $cf, $d0, $d2, $d2, $00, $04                  ;; $2f
+    METATILE $cf, $d0, $d2, $d2, $00, $04, BGP_TEMPLE      ;; $2f
     METATILE $25, $3e, $36, $37, $28, $04                  ;; $30
     METATILE $38, $39, $44, $45, $00, $04                  ;; $31
     METATILE $4e, $41, $55, $b2, $10, $04                  ;; $32
@@ -102,11 +102,11 @@ metatilesOutdoor:
     METATILE $89, $8a, $8c, $8d, $00, $05, BGP_SKY         ;; $39
     METATILE $8a, $b5, $8d, $8e, $00, $05, BGP_SKY         ;; $3a
     METATILE $1f, $7f, $1f, $7f, $30, $05, BGP_STEPS       ;; $3b
-    METATILE $eb, $25, $25, $25, $30, $05                  ;; $3c
+    METATILE $eb, $25, $25, $25, $30, $05, BGP_TEMPLE      ;; $3c
     METATILE $20, $de, $20, $dd, $30, $05                  ;; $3d
 ; Fancy parapet with sky.
     METATILE $b5, $b5, $cf, $d0, $20, $04, BGP_SKY, BGP_SKY, BGP_DEFAULT, BGP_DEFAULT ;; $3e
-    METATILE $ea, $ea, $cf, $d0, $20, $04                  ;; $3f
+    METATILE $ea, $ea, $cf, $d0, $20, $04, BGP_TEMPLE      ;; $3f
     METATILE $3f, $25, $44, $40, $20, $06                  ;; $40
     METATILE $42, $43, $44, $45, $00, $04                  ;; $41
     METATILE $46, $47, $48, $49, $00, $04                  ;; $42
@@ -133,7 +133,7 @@ metatilesOutdoor:
     METATILE $e8, $e9, $e8, $e9, $30, $05, BGP_BRIDGE      ;; $57
     METATILE $dd, $de, $de, $dd, $30, $05                  ;; $58
     METATILE $80, $81, $82, $83, $30, $85                  ;; $59
-    METATILE $cf, $d0, $d2, $d2, $00, $04                  ;; $5a
+    METATILE $cf, $d0, $d2, $d2, $00, $04, BGP_CASTLE      ;; $5a
     METATILE $08, $09, $08, $09, $00, $05, BGP_FALLS       ;; $5b
     METATILE $0a, $0b, $0a, $0b, $c0, $07, BGP_FALLS       ;; $5c
     METATILE $8c, $8d, $8e, $8f, $00, $04                  ;; $5d Unused?
@@ -144,7 +144,7 @@ metatilesOutdoor:
     METATILE $15, $4b, $32, $16, $10, $04                  ;; $62
     METATILE $4e, $41, $55, $2f, $10, $04                  ;; $63
     METATILE $a0, $a1, $44, $45, $00, $04                  ;; $64
-    METATILE $ea, $ea, $ea, $ea, $30, $05                  ;; $65
+    METATILE $ea, $ea, $ea, $ea, $30, $05, BGP_TEMPLE      ;; $65
     METATILE $2e, $2f, $b4, $31, $20, $04                  ;; $66
     METATILE $b4, $31, $d2, $d2, $00, $00                  ;; $67
     METATILE $d1, $d1, $30, $31, $00, $04                  ;; $68
@@ -158,7 +158,7 @@ metatilesOutdoor:
     METATILE $2e, $2f, $2e, $2f, $30, $85                  ;; $70
     METATILE $dd, $de, $de, $dd, $30, $85                  ;; $71
     METATILE $52, $53, $54, $2f, $10, $04                  ;; $72
-    METATILE $cf, $d0, $26, $26, $00, $04                  ;; $73
+    METATILE $cf, $d0, $26, $26, $00, $04, BGP_TEMPLE      ;; $73
     METATILE $08, $09, $08, $09, $f0, $87, BGP_FALLS       ;; $74
     METATILE $52, $19, $1a, $33, $10, $04                  ;; $75
     METATILE $56, $2f, $57, $58, $20, $06                  ;; $76
@@ -680,11 +680,11 @@ metatilesWorldmap:
     METATILE $10, $73, $10, $75, $c0, $07, BGP_RIVER       ;; $18
     METATILE $d3, $d4, $d5, $d6, $10, $04                  ;; $19
     METATILE $d7, $d8, $d9, $da, $10, $04                  ;; $1a
-    METATILE $fc, $fd, $fe, $ff, $00, $04                  ;; $1b
+    METATILE $fc, $fd, $fe, $ff, $00, $04, BGP_AMMONITE    ;; $1b
     METATILE $42, $43, $df, $e0, $00, $04                  ;; $1c
     METATILE $4a, $4b, $2e, $4d, $10, $04                  ;; $1d
     METATILE $52, $53, $54, $2f, $10, $04                  ;; $1e
-    METATILE $e5, $e5, $e6, $e6, $00, $04                  ;; $1f
+    METATILE $e5, $e5, $e6, $e6, $00, $04, BGP_PORTCULLIS  ;; $1f
     METATILE $1d, $0d, $1e, $1f, $90, $07, BGP_OCEAN       ;; $20
     METATILE $0c, $0d, $20, $21, $80, $07, BGP_OCEAN       ;; $21
     METATILE $0c, $22, $23, $24, $90, $07, BGP_OCEAN       ;; $22
@@ -724,7 +724,7 @@ metatilesWorldmap:
     METATILE $5f, $60, $26, $61, $00, $04                  ;; $44
     METATILE $ae, $af, $b0, $b1, $06, $04                  ;; $45
     METATILE $aa, $ab, $ac, $ad, $00, $04, BGP_CRYSTAL     ;; $46
-    METATILE $9a, $9b, $9c, $9d, $00, $04                  ;; $47
+    METATILE $9a, $9b, $9c, $9d, $00, $04, BGP_PALM        ;; $47
     METATILE $b6, $b7, $b8, $b9, $00, $04                  ;; $48
     METATILE $b2, $b3, $b3, $b2, $30, $05                  ;; $49
     METATILE $c9, $ca, $cb, $cc, $30, $05                  ;; $4a
