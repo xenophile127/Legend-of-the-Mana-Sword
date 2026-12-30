@@ -70,6 +70,7 @@ DEF BGP_BLUE        RB 1
 
 ; Grayscale palette
 DEF BGP_CHESS       RB 0
+DEF BGP_MAP_BKG     RB 0
 DEF BGP_MAST        RB 0
 DEF BGP_PANOPLY     RB 0
 DEF BGP_SIGN_SMITH  RB 0

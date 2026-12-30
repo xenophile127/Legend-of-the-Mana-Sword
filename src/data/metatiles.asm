@@ -593,7 +593,7 @@ metatilesTitle:
     METATILE $21, $11, $21, $21, $30, $00                  ;; $0d
     METATILE $11, $21, $21, $21, $30, $00                  ;; $0e
     METATILE $21, $21, $21, $21, $30, $00                  ;; $0f
-    METATILE $22, $22, $22, $22, $f0, $00                  ;; $10
+    METATILE $22, $22, $22, $22, $f0, $00, BGP_MAP_BKG     ;; $10
     METATILE $3f, $3f, $3f, $3f, $30, $00                  ;; $11
     METATILE $30, $25, $31, $25, $30, $00, BGP_LIGHT       ;; $12
     METATILE $25, $25, $25, $25, $30, $00, BGP_LIGHT       ;; $13
