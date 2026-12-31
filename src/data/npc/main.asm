@@ -157,14 +157,14 @@ ENDC
     NPC_DATA $81, $0b, $40, $08, data_09_5f00, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0267, $0000 ;; 03:6afa NPC_GUY_TOPPLE
     NPC_DATA $81, $0b, $40, $08, data_09_6100, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0268, $0000 ;; 03:6b12 NPC_GUY_TOPPLE_HOUSE
     NPC_DATA $81, $61, $50, $08, data_09_6000, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0269, $0000 ;; 03:6b2a NPC_GIRL_TOPPLE_HOUSE
-    NPC_DATA $81, $61, $60, $08, data_09_6400, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_026a, $0000 ;; 03:6b42 NPC_OLDMAN_TOPPLE
+    NPC_DATA $81, $61, $60, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_026a, $0000 ;; 03:6b42 NPC_OLDMAN_TOPPLE
     NPC_DATA $81, $0b, $50, $08, data_09_5f00, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01e1, $0000 ;; 03:6b5a NPC_GUY_KETTS
     NPC_DATA $81, $0b, $60, $08, data_09_6600, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01e2, $0000 ;; 03:6b72 NPC_GIRL_KETTS
     NPC_DATA $81, $61, $40, $08, data_09_6000, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01e9, $0000 ;; 03:6b8a NPC_WOMAN_WENDEL
     NPC_DATA $81, $0b, $40, $08, data_09_6100, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01ea, $0000 ;; 03:6ba2 NPC_GUY_WENDEL2
     NPC_DATA $81, $0b, $50, $08, data_09_5f00, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01eb, $0000 ;; 03:6bba NPC_GUY_WENDEL_HOUSE
     NPC_DATA $81, $0b, $50, $08, data_09_6200, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01ec, $0000 ;; 03:6bd2 NPC_GIRL_WENDEL
-    NPC_DATA $81, $61, $60, $08, data_09_6400, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01ed, $0000 ;; 03:6bea NPC_OLDMAN_WENDEL
+    NPC_DATA $81, $61, $60, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01ed, $0000 ;; 03:6bea NPC_OLDMAN_WENDEL
     NPC_DATA $81, $0b, $40, $08, data_09_6700, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01f2, $0000 ;; 03:6c02 NPC_DWARF_1
     NPC_DATA $81, $61, $40, $08, data_09_6700, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01f3, $0000 ;; 03:6c1a NPC_DWARF_2
     NPC_DATA $81, $0b, $50, $08, data_09_6700, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_01f4, $0000 ;; 03:6c32 NPC_DWARF_3
@@ -174,21 +174,21 @@ ENDC
     NPC_DATA $81, $0b, $40, $08, data_09_5f00, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_020b, $0000 ;; 03:6c92 NPC_GUY_AIRSHIP_2
     NPC_DATA $81, $0b, $50, $08, data_09_5f00, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_020d, $0000 ;; 03:6caa NPC_GUY_AIRSHIP_3
     NPC_DATA $81, $0b, $60, $08, data_09_5f00, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_020e, $0000 ;; 03:6cc2 NPC_GUY_AIRSHIP_4
-    NPC_DATA $81, $61, $40, $08, data_09_6400, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0211, $0000 ;; 03:6cda NPC_OLDMAN_MENOS_1
+    NPC_DATA $81, $61, $40, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0211, $0000 ;; 03:6cda NPC_OLDMAN_MENOS_1
     NPC_DATA $81, $0b, $50, $08, data_09_6100, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0212, $0000 ;; 03:6cf2 NPC_GUY_MENOS
     NPC_DATA $81, $0b, $40, $08, data_09_6600, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0213, $0000 ;; 03:6d0a NPC_GIRL_MENOS_1
-    NPC_DATA $81, $61, $50, $08, data_09_6400, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0214, $0000 ;; 03:6d22 NPC_OLDMAN_MENOS_2
+    NPC_DATA $81, $61, $50, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0214, $0000 ;; 03:6d22 NPC_OLDMAN_MENOS_2
     NPC_DATA $81, $0b, $50, $08, data_09_6000, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0215, $0000 ;; 03:6d3a NPC_GIRL_MENOS
     NPC_DATA $81, $0b, $40, $08, data_09_6200, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0216, $0000 ;; 03:6d52 NPC_WOMAN_MENOS_2
     NPC_DATA $81, $0b, $60, $08, data_09_5e00, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021a, $0000 ;; 03:6d6a NPC_GIRL_JADD_1
-    NPC_DATA $81, $61, $50, $08, data_09_6400, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021b, $0000 ;; 03:6d82 NPC_OLDMAN_JADD
+    NPC_DATA $81, $61, $50, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021b, $0000 ;; 03:6d82 NPC_OLDMAN_JADD
     NPC_DATA $81, $0b, $40, $08, data_09_6200, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021c, $0000 ;; 03:6d9a NPC_GIRL_JADD_2
     NPC_DATA $81, $0b, $40, $08, data_09_6100, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021d, $0000 ;; 03:6db2 NPC_GUY_JADD
     NPC_DATA $81, $0b, $50, $08, data_09_6700, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021e, $0000 ;; 03:6dca NPC_DWARF_JADD
-    NPC_DATA $81, $0b, $60, $08, data_09_6300, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021f, $0000 ;; 03:6de2 NPC_SALESMAN_JADD
+    NPC_DATA $81, $0b, $60, $08, gfxNpcSalesman, tileorderNpc, metaspritesTabel60Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_021f, $0000 ;; 03:6de2 NPC_SALESMAN_JADD
     NPC_DATA $81, $0b, $40, $08, data_09_6000, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0220, $0000 ;; 03:6dfa NPC_GIRL_JADD_3
     NPC_DATA $81, $0b, $50, $08, data_09_5f00, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0221, $0000 ;; 03:6e12 NPC_BOY_JADD
-    NPC_DATA $81, $61, $40, $08, data_09_6400, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0230, $0000 ;; 03:6e2a NPC_OLDMAN_ISH
+    NPC_DATA $81, $61, $40, $08, gfxNpcOldman, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0230, $0000 ;; 03:6e2a NPC_OLDMAN_ISH
     NPC_DATA $81, $0b, $50, $08, data_09_5f00, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0233, $0000 ;; 03:6e42 NPC_GUY_ISH_1
     NPC_DATA $81, $0b, $40, $08, data_09_5f00, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0234, $0000 ;; 03:6e5a NPC_GUY_ISH_2
     NPC_DATA $81, $61, $50, $08, data_09_6000, tileorderNpc, metaspritesTabel50Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0235, $0000 ;; 03:6e72 NPC_GIRL_ISH
@@ -205,7 +205,7 @@ ENDC
     NPC_DATA $81, $5e, $50, $08, data_09_5f00, tileorderNpc, metaspritesTable5cUnmoving, $01, $01, $01, $01, $01, $01, $00, $00, $00, $00, script_0251, $0000 ;; 03:6f7a NPC_GUY_LORIM_FROZEN
     NPC_DATA $81, $5e, $40, $08, data_09_5f00, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0252, $0000 ;; 03:6f92 NPC_GUY_LORIM_1
     NPC_DATA $81, $5e, $40, $08, data_09_5f00, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $04, $04, $04, $04, script_0253, $0000 ;; 03:6faa NPC_GUY_LORIM_2
-    NPC_DATA $81, $5f, $40, $08, data_09_6300, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $00, $00, $00, $00, script_025d, $0000 ;; 03:6fc2 NPC_SALESMAN
+    NPC_DATA $81, $5f, $40, $08, gfxNpcSalesman, tileorderNpc, metaspritesTabel40Normal, $00, $01, $01, $00, $00, $00, $00, $00, $00, $00, script_025d, $0000 ;; 03:6fc2 NPC_SALESMAN
     NPC_DATA $81, $5e, $00, $00, gfxBlankTiles09, tileorderNpc, metaspritesInvisible, $00, $01, $01, $00, $00, $00, $00, $00, $00, $00, script_0260, $0000 ;; 03:6fda NPC_INV_SALESMAN_1
     NPC_DATA $81, $5f, $40, $08, gfxNpcGirl, tileorderNpc, metaspritesTable40Red, $00, $01, $01, $00, $00, $00, $00, $00, $00, $00, script_0258, $0000 ;; 03:6ff2 NPC_FUJI_2
     NPC_DATA $81, $5e, $00, $00, gfxBlankTiles09, tileorderNpc, metaspritesInvisible, $00, $01, $01, $00, $00, $00, $00, $00, $00, $00, script_025e, $0000 ;; 03:700a NPC_INV_SALESMAN_2
